@@ -57,6 +57,6 @@ The purpose of the board is to gather signals from connected external sensors (u
 </table>
 
 <h2>How to correctly connect Raspberry Pi Pico with a board</h2>
-<p>!!! While inserting RPI into a board make sure its' USB port is facing Molex Micro-fit Connector. 
+<p>!!! While inserting RPI into a board make sure its USB port is facing Molex Micro-fit Connector. 
   Otherwise pins will be uncorrectly paired, which may cause unproper behaviour of the whole board or even it's permanent damage. !!!</p>
 
