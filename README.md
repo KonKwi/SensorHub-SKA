@@ -8,9 +8,9 @@ The purpose of the board is to gather signals from connected external sensors (u
 <p></p>
 <p>The operating unit of the board is Raspberry Pi Pico connected with the board via female headers. Such decision enables fast change of the malfunctioning unit, without the need of changing the whole board.</p>
 <p></p>
-<p>Raspberry Pi Pico receives signals from sensors using I2C protocol and passes them via SPI protocol to CAN controller MCP2515 and CAN transceiver MCP2542FD. Futher, signal is converted into CAN protocol and is delivered to the destination via Molex Micro-Fit 3.0 connector.</p1>
+<p>Raspberry Pi Pico receives signals from sensors using I2C protocol and passes them via SPI protocol to CAN controller MCP2515 and CAN transceiver MCP2542FD. Futher, signal is converted into CAN protocol and delivered to the destination via Molex Micro-Fit 3.0 connector.</p1>
 <p></p>
-<p>Molex Micro-Fit 3.0 connector is also used to provide power to all components on the board from the external power supply (5V DC).</p>
+<p>Molex Micro-Fit 3.0 connector is also used to provide power to all components on the board from the external power supply (+5V DC). </p>
 
 <h2>Schematic</h2>
 <p>The schematic of the board can be found <a href="SensorHub Schematic.png">here</a>.</p>
@@ -40,7 +40,7 @@ The purpose of the board is to gather signals from connected external sensors (u
     <td>CANH</td>
   </tr>
   <tr>
-    <td>5V</td>
+    <td>+5V</td>
     <td>GND</td>
   </tr>
 </table>
