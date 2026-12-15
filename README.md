@@ -23,7 +23,7 @@ The purpose of the board is to gather signals from connected external sensors (u
 <li><a href="https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP2542FD-MCP2542WFD-4WFD-Data-Sheet-DS20005514C.pdf">CAN FD Transceiver MCP2542FD</a>.</li>
 </ul>
 
-<h2>PCB Layout and Dimentions</h2>
+<h2>PCB Layout and Dimensions</h2>
 <img src="images/PCB%20Layout%20and%20Dimensions%20-%20SensorHub.png" alt="" width="550"/>
 
 <h2>3D View</h2>
