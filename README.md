@@ -21,3 +21,21 @@ The purpose of the board is to gather signals from connected external sensors (u
 </ul>
 <h2>PCB Layout and Dimentions</h2>
 <img src="PCB%20Layout%20and%20Dimensions%20-%20SensorHub.png" alt="" width="550"/>
+<h2>3D View</h2>
+<img src="Top View 3d - SensorHub.png" alt="" width="550"/>
+<img src="Side View 3d (2) - SensorHub.png" alt="" width="1000"/>
+<img src="Side View 3d - SensorHub.png" alt="" width="1000"/>
+<h2>Pinout (Molex Micro-fit 3.0 Connector</h2>
+<img src="Molex Micro-Fit 3.0 Connector 3d.png" alt="" width="1000"/>
+<table>
+  <tr>
+    <td>GND</td>
+    <td>GND</td>
+  </tr>
+  <tr>
+    <td>GND</td>
+    <td>GND</td>
+  </tr>
+</table>
+
+
