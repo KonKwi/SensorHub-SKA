@@ -24,16 +24,16 @@ The purpose of the board is to gather signals from connected external sensors (u
 </ul>
 
 <h2>PCB Layout and Dimentions</h2>
-<img src="PCB%20Layout%20and%20Dimensions%20-%20SensorHub.png" alt="" width="550"/>
+<img src="images/PCB%20Layout%20and%20Dimensions%20-%20SensorHub.png" alt="" width="550"/>
 
 <h2>3D View</h2>
-<img src="Top View 3d - SensorHub.png" alt="" width="550"/>
-<img src="Side View 3d (2) - SensorHub.png" alt="" width="1000"/>
-<img src="Side View 3d - SensorHub.png" alt="" width="1000"/>
-<img src="Bottom View 3d - SensorHub.png" alt="" width="550"/>
+<img src="images/Top View 3d - SensorHub.png" alt="" width="550"/>
+<img src="images/Side View 3d (2) - SensorHub.png" alt="" width="1000"/>
+<img src="images/Side View 3d - SensorHub.png" alt="" width="1000"/>
+<img src="images/Bottom View 3d - SensorHub.png" alt="" width="550"/>
 
 <h2>Pinout of Molex Micro-fit 3.0 Connector</h2>
-<img src="Molex Micro-Fit 3.0 Connector 3d.png" alt="" width="800"/>
+<img src="images/Molex Micro-Fit 3.0 Connector 3d.png" alt="" width="800"/>
 <table>
   <tr>
     <td>CANL</td>
@@ -46,7 +46,7 @@ The purpose of the board is to gather signals from connected external sensors (u
 </table>
 
 <h2>Pinout of I2C Connector</h2>
-<img src="Sensor Connector View 3d.png" alt="" width="800"/>
+<img src="images/Sensor Connector View 3d.png" alt="" width="800"/>
 <table>
   <tr>
     <td>GND</td>
