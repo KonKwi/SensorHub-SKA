@@ -19,7 +19,5 @@ The purpose of the board is to gather signals from connected external sensors (u
 <li><a href="https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP2515-Family-Data-Sheet-DS20001801K.pdf">CAN Controller MCP2515</a>.</li>
 <li><a href="https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP2542FD-MCP2542WFD-4WFD-Data-Sheet-DS20005514C.pdf">CAN FD Transceiver MCP2542FD</a>.</li>
 </ul>
-<h2>PCB Layout</h2>
-<img src="SensorHub PCB Layout.png" alt="" width="550"/>
-<h2>PCB Dimentions</h2>
-<img src="SensorHub PCB Layout.png" alt="" width="550"/>
+<h2>PCB Layout and Dimentions</h2>
+<img src="PCB%20Layout%20and%20Dimensions%20-%20SensorHub.png" alt="" width="550"/>
