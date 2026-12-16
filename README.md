@@ -13,7 +13,7 @@ The purpose of the board is to gather signals from connected external sensors (u
 <p>Molex Micro-Fit 3.0 connector is also used to provide power to all components on the board from the external power supply (+5V DC). </p>
 
 <h2>Schematic</h2>
-<p>The schematic of the board can be found <a href="SensorHub Schematic.png">here</a>.</p>
+<p>The schematic of the board can be found <a href="images/SensorHub Scheme.png">here</a>.</p>
 
 <h2>Datasheets</h2>
 <p>Below are listed datasheets of key components of the board:</p>
@@ -50,8 +50,8 @@ The purpose of the board is to gather signals from connected external sensors (u
 <table>
   <tr>
     <td>GND</td>
-    <td>SDA</td>
     <td>3V3 RPI</td>
+    <td>SDA</td>
     <td>SCL</td>
   </tr>
 </table>
@@ -60,7 +60,7 @@ The purpose of the board is to gather signals from connected external sensors (u
 <p>!!! While inserting RPI into a board make sure its USB port is facing Molex Micro-fit Connector. 
   Otherwise pins will be uncorrectly paired, which may cause unproper behaviour of the whole board or even it's permanent damage. !!!</p>
 <h2>RPI Pins</h2>
-<p>For proper functioning of the board, it is required to program pins of Raspberry Pi Pico as follows:</p>
+<p>For proper functioning of the board, make sure to program pins of Raspberry Pi Pico as follows:</p>
 
 <h3>CAN Transceiver MCP2542FD</h3>
 <ul>
