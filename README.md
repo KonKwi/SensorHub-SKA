@@ -59,4 +59,27 @@ The purpose of the board is to gather signals from connected external sensors (u
 <h2>How to correctly connect Raspberry Pi Pico with a board</h2>
 <p>!!! While inserting RPI into a board make sure its USB port is facing Molex Micro-fit Connector. 
   Otherwise pins will be uncorrectly paired, which may cause unproper behaviour of the whole board or even it's permanent damage. !!!</p>
+<h2>RPI Pins</h2>
+<p>For proper functioning of the board, it is required to program pins of Raspberry Pi Pico as follows:</p>
+
+<h3>CAN Transceiver MCP2542FD</h3>
+<ul>
+  <li>STBY -> GP2</li>
+</ul>
+
+<h3>I2C lines</h3>
+<ul>
+  <li>SDA -> GP4</li>
+  <li>SCL -> GP5</li>
+</ul>
+
+<h3>CAN Controller MCP2515</h3>
+<ul>
+  <li>INT -> GP9</li>
+  <li>SCKL -> GP10</li>
+  <li>MOSI -> GP11</li>
+  <li>MISO -> GP12</li>
+  <li>CS -> GP13</li>
+</ul>
+
 
