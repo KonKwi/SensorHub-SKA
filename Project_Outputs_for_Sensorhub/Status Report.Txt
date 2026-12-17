@@ -3,18 +3,28 @@ Type  : GerberX2
 From  : Variant [[No Variations]] of Project [SKA_PROJECT_V1.PrjPcb]
    Generated File[SensorHub_v2 PCB_Copper_Signal_Top.gbr]
    Generated File[SensorHub_v2 PCB_Copper_Signal_Bot.gbr]
+   Generated File[SensorHub_v2 PCB_Pads_Bot.gbr]
+   Generated File[SensorHub_v2 PCB_Pads_Top.gbr]
    Generated File[SensorHub_v2 PCB_Legend_Top.gbr]
    Generated File[SensorHub_v2 PCB_Legend_Bot.gbr]
    Generated File[SensorHub_v2 PCB_Soldermask_Top.gbr]
    Generated File[SensorHub_v2 PCB_Soldermask_Bot.gbr]
    Generated File[SensorHub_v2 PCB_Paste_Top.gbr]
    Generated File[SensorHub_v2 PCB_Paste_Bot.gbr]
+   Generated File[SensorHub_v2 PCB_Keep-out.gbr]
+   Generated File[SensorHub_v2 PCB_Mechanical_1.gbr]
+   Generated File[SensorHub_v2 PCB_Mechanical_13.gbr]
+   Generated File[SensorHub_v2 PCB_Mechanical_15.gbr]
    Generated File[SensorHub_v2 PCB_Profile.gbr]
+   Generated File[SensorHub_v2 PCB_NPTH_Drill.gbr]
+   Generated File[SensorHub_v2 PCB_PTH_Drill.gbr]
+   Generated File[SensorHub_v2 PCB_Drawing_1.gbr]
+   Generated File[SensorHub_v2 PCB_Drillmap_1.gbr]
    Generated File[SensorHub_v2 PCB.EXTREP]
    Generated File[SensorHub_v2 PCB.REP]
 
 
-Files Generated   : 11
+Files Generated   : 21
 Documents Printed : 0
 
-Finished Output Generation At 08:29:21 On 17.12.2026
+Finished Output Generation At 08:47:13 On 17.12.2026
