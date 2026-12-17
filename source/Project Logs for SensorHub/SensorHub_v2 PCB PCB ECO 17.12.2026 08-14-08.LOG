@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=RXCAN Pin=IC1-1
+Removed Pin From Net: NetName=TXCAN Pin=IC1-4
+Added Pin To Net: NetName=TXCAN Pin=IC1-1
+Added Pin To Net: NetName=RXCAN Pin=IC1-4

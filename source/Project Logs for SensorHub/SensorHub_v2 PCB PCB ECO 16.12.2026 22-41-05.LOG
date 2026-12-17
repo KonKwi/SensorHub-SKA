@@ -1,0 +1,16 @@
+Removed Pin From Net: NetName=SDA Pin=J4-2
+Removed Pin From Net: NetName=3V3_PICO Pin=J4-3
+Removed Pin From Net: NetName=SDA Pin=J5-2
+Removed Pin From Net: NetName=3V3_PICO Pin=J5-3
+Removed Pin From Net: NetName=SDA Pin=J6-2
+Removed Pin From Net: NetName=3V3_PICO Pin=J6-3
+Removed Pin From Net: NetName=SDA Pin=J7-2
+Removed Pin From Net: NetName=3V3_PICO Pin=J7-3
+Added Pin To Net: NetName=3V3_PICO Pin=J4-2
+Added Pin To Net: NetName=SDA Pin=J4-3
+Added Pin To Net: NetName=3V3_PICO Pin=J5-2
+Added Pin To Net: NetName=SDA Pin=J5-3
+Added Pin To Net: NetName=3V3_PICO Pin=J6-2
+Added Pin To Net: NetName=SDA Pin=J6-3
+Added Pin To Net: NetName=3V3_PICO Pin=J7-2
+Added Pin To Net: NetName=SDA Pin=J7-3

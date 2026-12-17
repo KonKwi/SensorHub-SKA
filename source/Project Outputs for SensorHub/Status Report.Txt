@@ -1,0 +1,20 @@
+Output: Gerber X2 Files
+Type  : GerberX2
+From  : Variant [[No Variations]] of Project [SKA_PROJECT_V1.PrjPcb]
+   Generated File[SensorHub_v2 PCB_Copper_Signal_Top.gbr]
+   Generated File[SensorHub_v2 PCB_Copper_Signal_Bot.gbr]
+   Generated File[SensorHub_v2 PCB_Legend_Top.gbr]
+   Generated File[SensorHub_v2 PCB_Legend_Bot.gbr]
+   Generated File[SensorHub_v2 PCB_Soldermask_Top.gbr]
+   Generated File[SensorHub_v2 PCB_Soldermask_Bot.gbr]
+   Generated File[SensorHub_v2 PCB_Paste_Top.gbr]
+   Generated File[SensorHub_v2 PCB_Paste_Bot.gbr]
+   Generated File[SensorHub_v2 PCB_Profile.gbr]
+   Generated File[SensorHub_v2 PCB.EXTREP]
+   Generated File[SensorHub_v2 PCB.REP]
+
+
+Files Generated   : 11
+Documents Printed : 0
+
+Finished Output Generation At 08:29:21 On 17.12.2026
